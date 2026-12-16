@@ -1,5 +1,6 @@
 {
-  "description": "Engage with an AI-driven learning platform that tracks your progress, motivates with streak counters, and connects you with a community of learners.",
+  "title": "bAIte",
+  "description": "a five-unit ai course in an app: a map of lesson nodes, streaks, and a glossary that unlocks as you go.",
   "robots": {
     "index": false
   },
